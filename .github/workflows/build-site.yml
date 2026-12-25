@@ -14,10 +14,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Run assembler
         run: |
+          set +e
           python3 .staging/assemble.py > .staging/log.txt 2>&1
           status=$?
+          set -e
           cat .staging/log.txt
           git config user.name "shadrackb1"
           git config user.email "shadrackb@kabarak.ac.ke"

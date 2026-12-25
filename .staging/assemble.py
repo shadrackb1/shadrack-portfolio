@@ -15,7 +15,7 @@ TARGETS = {
 def main():
     groups = {}
     for out, prefix in TARGETS.items():
-        parts = sorted(STAGE.glob(prefix + ".*"))
+        parts = sorted(p for p in STAGE.glob(prefix + ".*") if p.name != "log.txt")
         if not parts:
             print("Missing parts for", out)
             return 1
@@ -30,6 +30,7 @@ def main():
 
     r = subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "pillow"])
     if r.returncode != 0:
+        print("pip install retry with --break-system-packages")
         subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "--break-system-packages", "pillow"], check=True)
 
     from PIL import Image, ImageDraw, ImageFont
