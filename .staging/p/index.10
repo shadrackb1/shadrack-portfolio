@@ -1,0 +1,41 @@
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="kicker">Pixel · Law student · Cybersecurity researcher · Builder</div>
+        <h1>Shadrack Baraka Mwahanga</h1>
+        <div class="alias">Online display name: Pixel</div>
+        <p class="lead">
+          I am a <strong>law student at Kabarak University</strong>, a cybersecurity researcher and programmer.
+          I build offline-first tools for Kenyan users. I am also the founder and Business Development Manager of
+          <strong>Byttecraft Limited</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn solid" href="#work">See my work</a>
+          <a class="btn" href="#byttecraft">Byttecraft</a>
+          <a class="btn" href="https://cal.com/byttecraft/website-review" target="_blank" rel="noopener">Book a free review</a>
+          <a class="btn" href="mailto:shadrackb@kabarak.ac.ke">Email me</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>LLB</b> Kabarak University</div>
+          <div><b>22</b> AI certifications completed</div>
+          <div><b>Founder</b> Byttecraft Limited</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="tape t1">FIELD PLATE · 2026</div>
+        <div class="stamp">FIELD COPY</div>
+        <div class="plate">
+          <img src="assets/field-plate.webp" width="640" height="427"
+               alt="Two-colour risograph still life: USB stick, map, stamp, notebook, feature phone outline" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="tape t2">RISO · RED / BLUE</div>
+      </div>
+    </section>
+
+    <section class="chapter" id="about">
+      <div class="chapter-head">
+        <div>

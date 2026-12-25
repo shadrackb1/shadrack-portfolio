@@ -1,0 +1,27 @@
+            <div class="tech">React 19 · TypeScript · Vite · Tailwind CSS · Firebase</div>
+          </div>
+          <div class="links">
+            <a class="go" href="https://github.com/shadrackb1/KSAS" target="_blank" rel="noopener">Repo →</a>
+            <a class="go" href="https://ksas-ten.vercel.app" target="_blank" rel="noopener">Live →</a>
+          </div>
+        </article>
+
+        <article class="case" data-tags="legal">
+          <div class="code">Juriscore</div>
+          <div>
+            <div class="tag-row"><span class="tag">Legal</span><span class="tag">Research</span><span class="tag">Live demo</span></div>
+            <h3>Juriscore</h3>
+            <p>Legal research app for Kenyan law students. Search local case law and statutes, read structured briefs, save notes, study flashcards, and cite in Kenyan formats. Core catalogs ship with the repo, so search does not depend on another site.</p>
+            <div class="tech">React Native · Expo · FastAPI · Supabase</div>
+          </div>
+          <div class="links">
+            <a class="go" href="https://github.com/shadrackb1/juriscore" target="_blank" rel="noopener">Repo →</a>
+            <a class="go" href="https://juriscore-three.vercel.app" target="_blank" rel="noopener">Live →</a>
+          </div>
+        </article>
+
+        <article class="case" data-tags="offline">
+          <div class="code">RIS</div>
+          <div>
+            <div class="tag-row"><span class="tag">Offline</span><span class="tag">AI</span><span class="tag">Team lead</span></div>
+            <h3>Research in a Stick</h3>

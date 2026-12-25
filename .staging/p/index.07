@@ -1,0 +1,35 @@
+}
+.case[hidden] { display: none; }
+@media (max-width: 700px) {
+  .case { grid-template-columns: 1fr; gap: 0.4rem; }
+}
+.case .code {
+  font-family: var(--mono); font-size: 0.75rem; color: var(--red); letter-spacing: 0.08em;
+  padding-top: 0.2rem;
+}
+.case h3 { font-family: var(--mark); font-size: 1.15rem; margin-bottom: 0.25rem; }
+.case p { color: var(--pencil); font-size: 0.95rem; max-width: 42rem; }
+.case .tech { font-family: var(--mono); font-size: 0.72rem; color: var(--mute); margin-top: 0.4rem; }
+.case .go { font-family: var(--mono); font-size: 0.78rem; white-space: nowrap; }
+.case .links { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: flex-end; }
+@media (max-width: 700px) { .case .links { justify-content: flex-start; padding-top: 0.3rem; } }
+.tag-row { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.35rem; }
+.tag {
+  font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.05em;
+  border: 1px solid var(--rule); color: var(--mute); padding: 0.12rem 0.4rem;
+}
+
+/* about + skills */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+@media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
+.note {
+  border-left: 3px solid var(--red); padding: 0.85rem 1rem; margin: 0 0 1rem;
+  background: color-mix(in srgb, var(--red) 6%, transparent);
+  font-family: var(--mark); font-size: 1.1rem;
+}
+.skill-list { list-style: none; border-top: 1px solid var(--rule); }
+.skill-list li {
+  display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.75rem;
+  padding: 0.65rem 0; border-bottom: 1px solid var(--rule); font-size: 0.93rem;
+}
+@media (max-width: 560px) { .skill-list li { grid-template-columns: 1fr; gap: 0.1rem; } }
