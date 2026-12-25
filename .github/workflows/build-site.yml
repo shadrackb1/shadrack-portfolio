@@ -20,18 +20,20 @@ jobs:
       - name: Run assembler
         run: |
           set +e
-          python3 .staging/assemble.py > .staging/log.txt 2>&1
+          python3 .staging/assemble.py > /tmp/assemble.log 2>&1
           status=$?
           set -e
-          cat .staging/log.txt
+          cat /tmp/assemble.log
           git config user.name "shadrackb1"
           git config user.email "shadrackb@kabarak.ac.ke"
           if [ $status -ne 0 ]; then
+            cp /tmp/assemble.log .staging/log.txt
             git add -A
             git commit -m "chore: assembler log" || true
             git push || true
             exit 1
           fi
+          rm -rf .staging
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "feat: upgrade portfolio with clear bio, Byttecraft, writing and SEO assets"

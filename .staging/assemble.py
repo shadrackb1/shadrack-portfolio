@@ -1,4 +1,4 @@
-import pathlib, shutil, subprocess, sys, urllib.request
+import pathlib, subprocess, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STAGE = ROOT / ".staging" / "p"
@@ -97,7 +97,6 @@ def main():
         p = ROOT / rel
         if p.exists():
             p.unlink()
-    shutil.rmtree(ROOT / ".staging", ignore_errors=True)
     print("assemble complete")
     return 0
 
