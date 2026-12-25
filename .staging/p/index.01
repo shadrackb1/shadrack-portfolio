@@ -1,0 +1,32 @@
+<meta name="twitter:description" content="Law student at Kabarak University. Cybersecurity researcher and programmer. Founder and Business Development Manager at Byttecraft Limited." />
+<meta name="twitter:image" content="https://shadrack-portfolio-alpha.vercel.app/assets/og.jpg" />
+<meta name="theme-color" content="#F3EDE2" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23F3EDE2' width='32' height='32'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-size='14' font-weight='700' fill='%23C23B22'%3ES%3C/text%3E%3C/svg%3E" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://shadrack-portfolio-alpha.vercel.app/#person",
+      "name": "Shadrack Baraka Mwahanga",
+      "alternateName": "Pixel",
+      "url": "https://shadrack-portfolio-alpha.vercel.app/",
+      "image": "https://shadrack-portfolio-alpha.vercel.app/assets/og.jpg",
+      "email": "mailto:shadrackb@kabarak.ac.ke",
+      "jobTitle": [
+        "Law student",
+        "Cybersecurity researcher",
+        "Programmer",
+        "Founder and Business Development Manager"
+      ],
+      "description": "Law student at Kabarak University, cybersecurity researcher and programmer, founder and Business Development Manager of Byttecraft Limited.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Kabarak University",
+        "url": "https://www.kabarak.ac.ke/"
+      },
+      "worksFor": { "@id": "https://shadrack-portfolio-alpha.vercel.app/#byttecraft" },
+      "founder": { "@id": "https://shadrack-portfolio-alpha.vercel.app/#byttecraft" },
+      "knowsAbout": [
+        "Cybersecurity",
