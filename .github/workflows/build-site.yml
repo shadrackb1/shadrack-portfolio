@@ -3,6 +3,8 @@ name: Assemble site
 on:
   push:
     branches: [main]
+    paths:
+      - '.staging/**'
 
 permissions:
   contents: write
@@ -14,13 +16,19 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run assembler
         run: |
-          if [ -f .staging/assemble.py ]; then
-            python3 .staging/assemble.py
-            git config user.name "shadrackb1"
-            git config user.email "shadrackb@kabarak.ac.ke"
+          python3 .staging/assemble.py > .staging/log.txt 2>&1
+          status=$?
+          cat .staging/log.txt
+          git config user.name "shadrackb1"
+          git config user.email "shadrackb@kabarak.ac.ke"
+          if [ $status -ne 0 ]; then
             git add -A
-            if ! git diff --cached --quiet; then
-              git commit -m "feat: upgrade portfolio with clear bio, Byttecraft, writing and SEO assets"
-              git push
-            fi
+            git commit -m "chore: assembler log" || true
+            git push || true
+            exit 1
+          fi
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "feat: upgrade portfolio with clear bio, Byttecraft, writing and SEO assets"
+            git push
           fi

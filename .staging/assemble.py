@@ -28,7 +28,10 @@ def main():
         path.write_text(data, encoding="utf-8")
         print("wrote", out, len(data))
 
-    subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "pillow"], check=True)
+    r = subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "pillow"])
+    if r.returncode != 0:
+        subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "--break-system-packages", "pillow"], check=True)
+
     from PIL import Image, ImageDraw, ImageFont
     fonts = ROOT / ".staging" / "fonts"
     fonts.mkdir(parents=True, exist_ok=True)
@@ -39,6 +42,13 @@ def main():
             urllib.request.urlretrieve(url, f)
         return str(f)
 
+    def setvar(fnt, axes):
+        try:
+            fnt.set_variation_by_axes(axes)
+        except Exception as e:
+            print("variation skipped:", e)
+        return fnt
+
     serif_path = font("serif.ttf", "https://raw.githubusercontent.com/google/fonts/main/ofl/librebaskerville/LibreBaskerville%5Bwght%5D.ttf")
     inter_path = font("inter.ttf", "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf")
 
@@ -46,6 +56,7 @@ def main():
     w = 640
     h = round(hero.height * w / hero.width)
     hero.resize((w, h), Image.LANCZOS).save(ROOT / "assets" / "field-plate.webp", "WEBP", quality=50, method=6)
+    print("hero webp done")
 
     W, H = 1200, 630
     PAPER = (243, 237, 226)
@@ -56,16 +67,11 @@ def main():
     img = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(img)
     d.rectangle([60, 0, 68, H], fill=RED)
-    serif = ImageFont.truetype(serif_path, 74)
-    serif.set_variation_by_axes([700])
-    inter = ImageFont.truetype(inter_path, 27)
-    inter.set_variation_by_axes([14, 400])
-    inter_b = ImageFont.truetype(inter_path, 21)
-    inter_b.set_variation_by_axes([14, 700])
-    mono = ImageFont.truetype(inter_path, 19)
-    mono.set_variation_by_axes([14, 600])
-    sf = ImageFont.truetype(inter_path, 26)
-    sf.set_variation_by_axes([14, 800])
+    serif = setvar(ImageFont.truetype(serif_path, 74), [700])
+    inter = setvar(ImageFont.truetype(inter_path, 27), [14, 400])
+    inter_b = setvar(ImageFont.truetype(inter_path, 21), [14, 700])
+    mono = setvar(ImageFont.truetype(inter_path, 19), [14, 600])
+    sf = setvar(ImageFont.truetype(inter_path, 26), [14, 800])
     x = 110
     d.text((x, 78), "PIXEL  ·  LAW STUDENT  ·  CYBERSECURITY RESEARCHER  ·  BUILDER", font=mono, fill=RED)
     d.text((x, 128), "Shadrack Baraka", font=serif, fill=INK)
@@ -84,15 +90,13 @@ def main():
     d.text((x, H - 58), "shadrack-portfolio-alpha.vercel.app", font=inter_b, fill=BLUE)
     d.text((W - 360, H - 58), "Byttecraft Limited · Reg. 54349", font=inter_b, fill=PENCIL)
     img.save(ROOT / "assets" / "og.jpg", "JPEG", quality=80, optimize=True, progressive=True)
+    print("og jpg done")
 
     for rel in ["badges-video.mp4", "ai-for-everyone.pdf", "ai-for-everyone.png", "elements-of-ai.png", "assets/field-plate.png"]:
         p = ROOT / rel
         if p.exists():
             p.unlink()
     shutil.rmtree(ROOT / ".staging", ignore_errors=True)
-    wf = ROOT / ".github" / "workflows" / "build-site.yml"
-    if wf.exists():
-        wf.unlink()
     print("assemble complete")
     return 0
 
