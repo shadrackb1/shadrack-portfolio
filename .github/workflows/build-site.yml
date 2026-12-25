@@ -1,0 +1,26 @@
+name: Assemble site
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run assembler
+        run: |
+          if [ -f .staging/assemble.py ]; then
+            python3 .staging/assemble.py
+            git config user.name "shadrackb1"
+            git config user.email "shadrackb@kabarak.ac.ke"
+            git add -A
+            if ! git diff --cached --quiet; then
+              git commit -m "feat: upgrade portfolio with clear bio, Byttecraft, writing and SEO assets"
+              git push
+            fi
+          fi

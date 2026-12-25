@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Attendance data is personal data: a short checklist for campus systems | Shadrack Baraka Mwahanga</title>
+<meta name="description" content="Before a campus system collects a student's location or device details, four questions from Kenya's data protection rules." />
+<meta name="author" content="Shadrack Baraka Mwahanga" />
+<link rel="canonical" href="https://shadrack-portfolio-alpha.vercel.app/writing/attendance-data-protection-checklist.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Attendance data is personal data: a short checklist for campus systems" />
+<meta property="og:description" content="Before a campus system collects a student's location or device details, four questions from Kenya's data protection rules." />
+<meta property="og:url" content="https://shadrack-portfolio-alpha.vercel.app/writing/attendance-data-protection-checklist.html" />
+<meta property="og:image" content="https://shadrack-portfolio-alpha.vercel.app/assets/og.jpg" />
+<meta property="article:published_time" content="2026-12-25" />
+<meta property="article:author" content="Shadrack Baraka Mwahanga" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#F3EDE2" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23F3EDE2' width='32' height='32'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-size='14' font-weight='700' fill='%23C23B22'%3ES%3C/text%3E%3C/svg%3E" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Attendance data is personal data: a short checklist for campus systems",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://shadrack-portfolio-alpha.vercel.app/writing/attendance-data-protection-checklist.html",
+  "image": "https://shadrack-portfolio-alpha.vercel.app/assets/og.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Shadrack Baraka Mwahanga",
+    "alternateName": "Pixel",
+    "url": "https://shadrack-portfolio-alpha.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Shadrack Baraka Mwahanga",
+    "url": "https://shadrack-portfolio-alpha.vercel.app/"
+  }
+}
+</script>
+<style>
+:root {
+  --paper: #F3EDE2; --ink: #1C1917; --pencil: #5C5346; --mute: #6B6358;
+  --red: #C23B22; --blue: #2F5D8C; --rule: #D9D0C0;
+  --mark: Georgia, "Times New Roman", serif;
+  --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--paper); color: var(--ink); font-family: var(--body); line-height: 1.7;
+  background-image: repeating-linear-gradient(transparent, transparent 27px, color-mix(in srgb, var(--rule) 55%, transparent) 27px, color-mix(in srgb, var(--rule) 55%, transparent) 28px);
+  background-size: 100% 28px;
+}
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.topbar { border-bottom: 1px solid var(--rule); background: color-mix(in srgb, var(--paper) 93%, transparent); position: sticky; top: 0; z-index: 10; }
+.bar { max-width: 820px; margin: 0 auto; padding: 0.85rem 1.25rem; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.logo { font-family: var(--mono); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.06em; color: var(--ink); text-decoration: none; }
+.logo i { color: var(--red); font-style: normal; }
+.bar a.back { font-family: var(--mono); font-size: 0.78rem; color: var(--mute); text-decoration: none; }
+.bar a.back:hover { color: var(--red); }
+main { max-width: 820px; margin: 0 auto; padding: 2.5rem 1.25rem 3.5rem; }
+.kicker { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; color: var(--red); text-transform: uppercase; margin-bottom: 0.6rem; }
+h1 { font-family: var(--mark); font-size: clamp(1.7rem, 4.5vw, 2.5rem); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+.byline { font-family: var(--mono); font-size: 0.76rem; color: var(--mute); margin-bottom: 1.75rem; border-bottom: 1px solid var(--rule); padding-bottom: 1rem; }
+h2 { font-family: var(--mark); font-size: 1.35rem; margin: 2rem 0 0.6rem; line-height: 1.25; }
+p { margin-bottom: 1rem; }
+ol { margin: 0 0 1rem 1.25rem; }
+li { margin-bottom: 0.5rem; }
+.note { border-left: 3px solid var(--red); padding: 0.85rem 1rem; margin: 1.5rem 0; background: color-mix(in srgb, var(--red) 6%, transparent); font-family: var(--mark); font-size: 1.05rem; }
+.disclaimer { font-family: var(--mono); font-size: 0.75rem; color: var(--mute); border-top: 1px solid var(--rule); padding-top: 1rem; }
+footer { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1.25rem; font-family: var(--mono); font-size: 0.75rem; color: var(--mute); display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; }
+footer a { color: var(--mute); }
+footer a:hover { color: var(--red); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="bar">
+    <a class="logo" href="../index.html">sbm<i>.</i>field</a>
+    <a class="back" href="../index.html#writing">← All writing</a>
+  </div>
+</header>
+<main>
+  <article>
+    <div class="kicker">Law and data · December 2026</div>
+    <h1>Attendance data is personal data: a short checklist for campus systems</h1>
+    <div class="byline">By Shadrack Baraka Mwahanga (Pixel), law student at Kabarak University</div>
+
+    <p>
+      When I added device checks and optional location checks to a campus attendance system, I had to ask a second question beyond "does it stop fraud?". That question was: "what data am I collecting, and is it allowed?"
+    </p>
+    <p>
+      An attendance system can collect a student's name, registration number, timestamps, device details, and location. Under Kenya's Data Protection Act, 2019, this is personal data. The Office of the Data Protection Commissioner (ODPC) oversees the Act. The Act sets principles for how personal data is collected and used, including purpose limitation, data minimisation, accuracy, storage limitation, and security.
+    </p>
+    <p>
+      You do not need to be a lawyer to apply those ideas. You need to write down honest answers to a few questions before you ship.
+    </p>
+
+    <h2>1. What is the purpose?</h2>
+    <p>
+      Write one sentence: "We collect this data to confirm that a registered student attended a class session." If a feature does not serve that purpose, leave it out. Do not reuse attendance data for marketing, research, or analytics without a separate lawful basis.
+    </p>
+
+    <h2>2. What is the minimum data we need?</h2>
+    <p>
+      A device check needs a device identifier. A location check needs a location. But do you need precise GPS for every scan, or is a simple "is the phone on campus" check enough? Every extra field adds risk. Collect the least data that makes the check work. This is the principle of data minimisation.
+    </p>
+
+    <h2>3. How long do we keep it?</h2>
+    <p>
+      Attendance records may belong in the academic record and need to stay for a set period. Device fingerprints and location logs do not need to live for years. Decide a retention period for each type of data and delete it when that period ends.
+    </p>
+
+    <h2>4. Who can see it?</h2>
+    <p>
+      A student should see their own record. A lecturer should see the class they teach. An administrator should see only what the role needs. Use role-based access rules on the server and database, and keep a log of who viewed or changed a record.
+    </p>
+
+    <h2>5. How do we tell students?</h2>
+    <p>
+      Give a short, plain-language notice the first time a student uses the system. Say what is collected, why, how long it is kept, and who to contact. A long policy page that nobody reads is weaker than one clear paragraph at the point of collection.
+    </p>
+
+    <h2>6. How do we protect it?</h2>
+    <p>
+      Encrypt data in transit, lock down database rules, rate-limit the check-in endpoint, and keep secrets out of the client app. The Act requires notification of the ODPC within 72 hours for certain personal data breaches, so have a plan for what happens when something goes wrong.
+    </p>
+
+    <h2>7. Can a student correct a wrong record?</h2>
+    <p>
+      Accuracy matters most when a record affects grades. Give the student a simple way to flag an error and give the lecturer a manual override. A system that cannot be corrected is neither fair nor accurate.
+    </p>
+
+    <div class="note">Build the security check and the privacy check together. Both ask the same question: what is the minimum this system needs to do the job well?</div>
+
+    <p>
+      In the attendance system I built (KSAS), location and network checks are optional. The core check uses a five-second QR token, device binding, and an enrollment match. That design reduces fraud without turning every scan into a location trace. You can read how it works in the companion note:
+      <a href="five-second-qr-codes.html">How a five-second QR code makes attendance harder to fake</a>.
+    </p>
+    <p class="disclaimer">
+      This note is general information from a law student, not legal advice. For a real deployment, check the current text of the Data Protection Act, 2019 and any guidance from the ODPC.
+    </p>
+  </article>
+
+  <footer>
+    <div>© 2026 Shadrack Baraka Mwahanga</div>
+    <div><a href="../index.html#work">Projects</a> · <a href="../index.html#contact">Contact</a></div>
+  </footer>
+</main>
+</body>
+</html>
