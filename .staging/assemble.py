@@ -3,21 +3,26 @@ import pathlib, shutil, subprocess, sys, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STAGE = ROOT / ".staging" / "p"
 
-FILES = {
-    "index.html": ["index.00", "index.01", "index.02", "index.03", "index.04", "index.05", "index.06", "index.07", "index.08", "index.09", "index.10", "index.11", "index.12", "index.13", "index.14", "index.15", "index.16", "index.17", "index.18", "index.19", "index.20", "index.21"],
-    "writing/five-second-qr-codes.html": ["a1.00", "a1.01", "a1.02", "a1.03", "a1.04", "a1.05"],
-    "writing/attendance-data-protection-checklist.html": ["a2.00", "a2.01", "a2.02", "a2.03", "a2.04", "a2.05"],
-    "README.md": ["readme.00"],
+# output file -> prefix of its parts (parts are joined in sorted order)
+TARGETS = {
+    "index.html": "index",
+    "writing/five-second-qr-codes.html": "a1",
+    "writing/attendance-data-protection-checklist.html": "a2",
+    "README.md": "readme",
 }
 
 
 def main():
-    missing = [p for parts in FILES.values() for p in parts if not (STAGE / p).exists()]
-    if missing:
-        print("Missing parts:", missing)
-        return 1
-    for out, parts in FILES.items():
-        data = "".join((STAGE / p).read_text(encoding="utf-8") for p in parts)
+    groups = {}
+    for out, prefix in TARGETS.items():
+        parts = sorted(STAGE.glob(prefix + ".*"))
+        if not parts:
+            print("Missing parts for", out)
+            return 1
+        groups[out] = parts
+        print(out, "parts:", [p.name for p in parts])
+    for out, parts in groups.items():
+        data = "".join(p.read_text(encoding="utf-8") for p in parts)
         path = ROOT / out
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(data, encoding="utf-8")

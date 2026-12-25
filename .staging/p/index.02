@@ -1,0 +1,49 @@
+        "Security assessment",
+        "Kenyan law",
+        "Legal research",
+        "Software engineering",
+        "Offline-first systems",
+        "Artificial intelligence"
+      ],
+      "sameAs": [
+        "https://github.com/shadrackb1",
+        "https://shadrackb1.github.io/playground/",
+        "https://learn.microsoft.com/en-us/users/shadrackbarakamwahanga-4798/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shadrack-portfolio-alpha.vercel.app/#byttecraft",
+      "name": "Byttecraft Limited",
+      "legalName": "Byttecraft Limited",
+      "description": "Byttecraft Limited is a Seychelles International Business Company that serves clients worldwide with website design and maintenance, digital marketing, and security maintenance and incident response.",
+      "identifier": "Seychelles IBC Reg. 54349",
+      "url": "https://byttecraft.gt.tc",
+      "email": "byttecraft@tuta.io",
+      "telephone": "+254746053175",
+      "founder": { "@id": "https://shadrack-portfolio-alpha.vercel.app/#person" },
+      "sameAs": [
+        "https://www.instagram.com/byttecraft.co/"
+      ],
+      "areaServed": "Worldwide",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "byttecraft@tuta.io",
+        "telephone": "+254746053175",
+        "url": "https://cal.com/byttecraft/website-review",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://shadrack-portfolio-alpha.vercel.app/#website",
+      "url": "https://shadrack-portfolio-alpha.vercel.app/",
+      "name": "Shadrack Baraka Mwahanga",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://shadrack-portfolio-alpha.vercel.app/#person" }
+    }
+  ]
+}
+</script>
+<style>

@@ -1,0 +1,51 @@
+:root {
+  --paper: #F3EDE2;
+  --ink: #1C1917;
+  --pencil: #5C5346;
+  --mute: #6B6358;
+  --red: #C23B22;
+  --blue: #2F5D8C;
+  --green: #3D6B4F;
+  --rule: #D9D0C0;
+  --tape: #C4B8A0;
+  --mark: Georgia, "Times New Roman", serif;
+  --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --max: 1080px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  line-height: 1.65;
+  background-image: repeating-linear-gradient(transparent, transparent 27px, color-mix(in srgb, var(--rule) 55%, transparent) 27px, color-mix(in srgb, var(--rule) 55%, transparent) 28px);
+  background-size: 100% 28px;
+}
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* site chrome */
+.site-header {
+  position: sticky; top: 0; z-index: 60;
+  background: color-mix(in srgb, var(--paper) 93%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+.bar {
+  max-width: var(--max); margin: 0 auto; padding: 0.85rem 1.25rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.logo {
+  font-family: var(--mono); font-weight: 700; font-size: 0.9rem;
+  letter-spacing: 0.06em; color: var(--ink); text-decoration: none;
+}
+.logo i { color: var(--red); font-style: normal; }
+.nav { display: flex; gap: 1.1rem; align-items: center; flex-wrap: wrap; }
+.nav a {
+  font-family: var(--mono); font-size: 0.78rem; color: var(--mute);
+  text-decoration: none; letter-spacing: 0.04em;
+}
