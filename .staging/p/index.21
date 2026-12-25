@@ -1,0 +1,9 @@
+        var tags = (c.getAttribute("data-tags") || "").split(/\s+/);
+        c.hidden = !(key === "all" || tags.indexOf(key) !== -1);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

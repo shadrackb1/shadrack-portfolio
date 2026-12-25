@@ -1,0 +1,29 @@
+            <li><span class="num">02</span><span>Digital marketing</span></li>
+            <li><span class="num">03</span><span>Security maintenance and incident response</span></li>
+          </ul>
+          <div class="cta-row" style="margin-bottom:0">
+            <a class="btn solid" href="https://cal.com/byttecraft/website-review" target="_blank" rel="noopener">Book a free website review</a>
+            <a class="btn" href="https://byttecraft.gt.tc" target="_blank" rel="noopener">Visit byttecraft.gt.tc</a>
+          </div>
+        </div>
+        <div>
+          <p class="blurb" style="margin-bottom:0.5rem">Contact Byttecraft:</p>
+          <ul class="contact-list">
+            <li><span class="k">Email</span><a href="mailto:byttecraft@tuta.io">byttecraft@tuta.io</a></li>
+            <li><span class="k">WhatsApp</span><a href="https://wa.me/254746053175" target="_blank" rel="noopener">0746 053 175</a></li>
+            <li><span class="k">Website</span><a href="https://byttecraft.gt.tc" target="_blank" rel="noopener">byttecraft.gt.tc</a></li>
+            <li><span class="k">Instagram</span><a href="https://www.instagram.com/byttecraft.co/" target="_blank" rel="noopener">@byttecraft.co</a></li>
+            <li><span class="k">Free review</span><a href="https://cal.com/byttecraft/website-review" target="_blank" rel="noopener">cal.com/byttecraft/website-review</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="contact">
+      <div class="contact-band">
+        <div>
+          <div class="sec-label">06 · Contact</div>
+          <h2>Say hello</h2>
+          <p class="blurb">For research, speaking, campus programs, or a project with Byttecraft.</p>
+        </div>
+        <div class="cta-row" style="margin-bottom:0">

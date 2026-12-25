@@ -1,0 +1,33 @@
+        <article class="post">
+          <div class="date">December 2026 · Security</div>
+          <h3><a href="writing/five-second-qr-codes.html">How a five-second QR code makes attendance harder to fake</a></h3>
+          <p>Screenshots are cheap and old codes should be useless. A short look at the checks behind KSAS and why each one matters.</p>
+          <a class="more" href="writing/five-second-qr-codes.html">Read the article →</a>
+        </article>
+        <article class="post">
+          <div class="date">December 2026 · Law and data</div>
+          <h3><a href="writing/attendance-data-protection-checklist.html">Attendance data is personal data: a short checklist for campus systems</a></h3>
+          <p>Before a campus system collects a student's location or device details, four questions from Kenya's data protection rules.</p>
+          <a class="more" href="writing/attendance-data-protection-checklist.html">Read the article →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter" id="byttecraft">
+      <div class="chapter-head">
+        <div>
+          <div class="sec-label">05 · Byttecraft Limited</div>
+          <h2>My company</h2>
+        </div>
+      </div>
+      <div class="company-band">
+        <div>
+          <h3>Byttecraft Limited</h3>
+          <div class="legal">Seychelles International Business Company · Reg. 54349</div>
+          <p>
+            I am the founder and Business Development Manager of Byttecraft Limited.
+            We serve clients worldwide from a Seychelles International Business Company.
+          </p>
+          <p>What we do:</p>
+          <ul class="services">
+            <li><span class="num">01</span><span>Website design and maintenance</span></li>
